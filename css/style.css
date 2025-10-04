@@ -1,0 +1,71 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+article {
+    min-height: 80vh;
+    background-color: #d4c49685;
+    padding: 20px;
+}
+
+nav {
+    background-color: #201301d7; 
+    
+}
+
+nav a {
+    color: white !important;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd75e !important;
+    border-radius: 10px;
+        transform: scale(1.1);
+        transition: all 0.3s ease-in-out;
+}
+
+#in h1 {
+    text-align: center;
+    color: #463f2c;
+    font-weight: bold;
+}
+
+.card-body {
+    text-align: center;
+    color: #463f2c;
+}
+
+.card-body a{
+    text-align: center;
+    background-color: #d4c49685;
+    font-weight: bold;
+    color: #463f2c;
+}
+
+#productos {
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: #201301d7;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+#video {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#vid {
+    border: 5px solid #201301d7;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}

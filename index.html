@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="Bootstrap/bootstrap.min.css">
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+    <title>Practica 9</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul class="nav justify-content-end">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#in">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#productos">Galeria</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#nosotros">Nosotros</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <article>
+        <div class="container" id="in">
+            <h1>Mi cafeteria</h1>
+            <p>Bienvenidos a mi cafeteria, el mejor lugar para disfrutar de un buen cafe y deliciosos postres.
+                Nuestro ambiente acogedor y nuestro personal amable te harán sentir como en casa.
+                Ven y prueba nuestras especialidades, desde un espresso fuerte hasta un capuchino cremoso.
+                No olvides acompañar tu bebida con uno de nuestros pasteles caseros o una rebanada de tarta.
+                ¡Te esperamos!</p>
+
+            <table class="table table-striped table-hover table-bordered">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Producto</th>
+                        <th scope="col">Precio</th>
+                        <th scope="col">Ingredientes</th>
+                        <th scope="col">Tamaño</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Cafe Americano</th>
+                        <td>$7</td>
+                        <td>Cafe, Agua</td>
+                        <td>16oz</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Capuchino</th>
+                        <td>$13</td>
+                        <td>Cafe, Leche, Espuma de leche</td>
+                        <td>16oz</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Cafe Frio</th>
+                        <td>$6</td>
+                        <td>Cafe, Hielo, Leche condensada</td>
+                        <td>16oz</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="container text-center" id="productos">
+                <div class="row">
+                    <div class="col">
+                        <div class="card" style="width: 18rem;">
+                            <img src="img/c_americano.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Cafe americano</h5>
+                                <p class="card-text">El cafe americano es una forma de diluir el café espresso para
+                                    hacerlo más suave y menos intenso.</p>
+                                <a href="#" class="btn btn-primary">Comprar</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card" style="width: 18rem;">
+                            <img src="img/capuchino.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Capuchino</h5>
+                                <p class="card-text"></p>El capuchino es una bebida de café italiana que se prepara con
+                                espresso, leche vaporizada y espuma de leche.</p>
+                                <a href="#" class="btn btn-primary">Comprar</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card" style="width: 18rem;">
+                            <img src="img/cafe_frio.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Cafe Frio</h5>
+                                <p class="card-text">El café frío es una bebida refrescante que se prepara con café
+                                    preparado y enfriado, hielo y, a menudo, leche o crema.</p>
+                                <a href="#" class="btn btn-primary">Comprar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="video" class="container text-center">
+            <iframe id="vid" width="560" height="315" src="https://www.youtube.com/embed/LHXwcNgO320?si=QKn4fyqIhWDCpCwG"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </article>
+    <footer id="nosotros">
+        <p>Mi cafeteria &copy; 2025</p>
+        <p>Ubicacion: Tuxtla Gutierraz, Chiapas</p>
+        <p>Contacto: micafeteria1234@guest.guest</p>
+    </footer>
+</body>
+
+</html>
+
+<!--
+Practica 9 - Creacion de una pagina web con HTML, CSS y JS, usando Bootstrap
+Hecho por Emilio Mtz
+-->
